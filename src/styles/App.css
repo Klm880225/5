@@ -1,0 +1,56 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(#0b0c2d, #1a1a3d);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+}
+
+.tarot-card, .zodiac-card, .iching-card {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.tarot-card {
+  width: 120px;
+  height: 200px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7b1fa2, #ba68c8);
+  color: white;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.zodiac-card {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #0c1a3b;
+  color: #ffeb3b;
+  font-size: 18px;
+}
+
+.iching-card {
+  width: 60px;
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  flex-direction: column;
+}
+
+.iching-line {
+  height: 8px;
+  margin: 5px 0;
+  border-radius: 2px;
+  background: #fff;
+}
+
+.hexagram-name {
+  margin-top: 5px;
+  font-weight: bold;
+}
